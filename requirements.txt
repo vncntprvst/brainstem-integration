@@ -1,0 +1,6 @@
+# Push/fetch scripts (push_subject.py, fetch_subject.py) use only the Python
+# standard library (urllib) — no third-party dependency required.
+
+# Export-to-NWB scripts (export_notes_to_nwb.py, validate_nwb.py) and the notebook:
+pynwb>=2.5.0
+brainstem_python_api_tools

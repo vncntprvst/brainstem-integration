@@ -1,0 +1,11 @@
+{
+  "subject_id": "EX_01",
+  "sex": "M",
+  "date_of_birth": "2025-01-15",
+  "genotype": "VGAT-ChR2-EYFP",
+  "goal": "Orofacial rhythm recording during licking",
+  "project": "Example Project",
+  "rig": "Ephys rig #1 - orofacial tracking",
+  "experimenter": "Jane Doe",
+  "institution": "Example Performance Center"
+}

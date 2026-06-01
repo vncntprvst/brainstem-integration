@@ -1,0 +1,12 @@
+{
+  "subject_id": "EX_01",
+  "session_date": "2025-03-10",
+  "recordings": [
+    {
+      "recording_id": "EX_01_2025-03-10_001",
+      "task": "Licking_moving_tube",
+      "processing_status": "spike_sorted",
+      "notes": "Synthetic example illustrating the per-session metadata schema consumed by push_subject.py."
+    }
+  ]
+}

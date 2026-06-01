@@ -1,0 +1,17 @@
+# Secrets — NEVER commit API tokens
+*access*.txt
+*token*.txt
+.env
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*_env/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
